@@ -1,0 +1,27 @@
+<article id="<%= dom_id(order) %>" class="order-card">
+  <div class="order-meta">
+    <p><strong>ID:</strong> <%= order.external_id %></p>
+    <p><strong>Created:</strong> <%= order.created_at_source.strftime("%B %d, %Y %H:%M") %></p>
+    <p><strong>Promotion Codes:</strong> <%= order.promotion_codes.any? ? order.promotion_codes.join(", ") : "-" %></p>
+    <p><strong>Discount Codes:</strong> <%= order.discount_code.presence || "-" %></p>
+    <p class="total"><strong>Total Price:</strong> <%= format("%.2f", order.total_price) %>&euro;</p>
+    <%= button_to "Complete", order_path(order), method: :patch, class: "btn-complete" %>
+  </div>
+
+  <div class="order-items">
+    <p><strong>Items:</strong></p>
+    <ul>
+      <% order.items.each do |item| %>
+        <li>
+          <span class="item-name"><%= item["name"] %> (<%= item["size"] %>)</span>
+          <% if Array(item["add"]).any? %>
+            <div class="item-mod"><em>Add:</em> <%= item["add"].join(", ") %></div>
+          <% end %>
+          <% if Array(item["remove"]).any? %>
+            <div class="item-mod"><em>Remove:</em> <%= item["remove"].join(", ") %></div>
+          <% end %>
+        </li>
+      <% end %>
+    </ul>
+  </div>
+</article>

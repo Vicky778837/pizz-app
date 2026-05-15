@@ -1,0 +1,15 @@
+<div class="orders-page">
+  <h1>Orders</h1>
+
+  <% if flash[:notice].present? %>
+    <p class="flash"><%= flash[:notice] %></p>
+  <% end %>
+
+  <% if @orders.any? %>
+    <div id="orders" class="orders-list">
+      <%= render @orders %>
+    </div>
+  <% else %>
+    <p class="empty-state">No open orders.</p>
+  <% end %>
+</div>

@@ -1,4 +1,4 @@
-# Evermood Rails Coding Challenge
+# Quinfy Rails Coding Challenge
 
 We are excited that you are interested in performing our coding challenge. The purpose of this assignment is to see how you approach problems and evaluate the quality of your code.
 
@@ -27,12 +27,12 @@ In [`data/config.yml`](data/config.yml) you can find the list of selectable pizz
 
 
 ## How to proceed and submit the solution
-- Arrange your time as you like. We are interested in you finding a solution you are happy with, not speed. But please do not spend more than 4 hours. 
+- Arrange your time as you like. We are interested in you finding a solution you are happy with, not speed. But please do not spend more than 5 hours. 
 - Create a private repository and checkout a feature branch.
 - Push your solution and work with git like you would on a real project.
 - Open a pull request when you are ready.
-- Add us to the repository and mention us in the pull request, so we can take a look at your solution.
-- Feel free to contact us at any time by mail with questions or difficulties.
+- Add us to the repository using the github username **Talha345** and mention us in the pull request, so we can take a look at your solution.
+- Feel free to contact us at any time by mail at **techsupport@quinfy.com** with questions or difficulties.
 
 
 ## What we are looking for
